@@ -148,4 +148,8 @@ playwright-report/
 
 # probe — generated HTML reports
 tests/probe/reports/
-config.bat
+
+# Env / secrets
+.env
+.env.*
+!.env.example
